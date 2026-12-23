@@ -65,11 +65,11 @@ queues:         BullMQ, RabbitMQ, AWS SQS
 infrastructure: AWS, Cloudflare, Docker, Linux
 ```
 
+## `$ git activity` — Contribution History
+
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazabaanihali&bg_color=0d1117&color=c9d1d9&line=ef5350&point=ffffff&area=true&area_color=ef5350&hide_border=true&hide_title=true)
+
 <p align="center">
   <strong>Build. Share. Learn.</strong><br />
   <sub>From Kashmir, India · <a href="https://x.com/murtazabanihali">Follow what I build next</a></sub>
 </p>
-
-## `$ git activity` — Contribution History
-
-![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazabaanihali&bg_color=0d1117&color=c9d1d9&line=ef5350&point=ffffff&area=true&area_color=ef5350&hide_border=true&hide_title=true)
