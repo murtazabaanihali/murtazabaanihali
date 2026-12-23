@@ -11,20 +11,6 @@
 
 I build products at **Dhem**, where AI, automation and developer infrastructure meet. From the interface to the database and the workers behind it, I like owning the whole system. I also built the shared accounts, authentication and billing API across Dhem products.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h2>10M+</h2><sub>searchable records in Badr</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>5</h2><sub>social platform integrations</sub>
-    </td>
-    <td align="center" width="33%">
-      <h2>2</h2><sub>official email SDKs</sub>
-    </td>
-  </tr>
-</table>
-
 ## `$ ls ~/products` — Selected work
 
 <table>
@@ -83,3 +69,7 @@ infrastructure: AWS, Cloudflare, Docker, Linux
   <strong>Build. Share. Learn.</strong><br />
   <sub>From Kashmir, India · <a href="https://x.com/murtazabanihali">Follow what I build next</a></sub>
 </p>
+
+## `$ git activity` — Contribution History
+
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazabaanihali&bg_color=0d1117&color=c9d1d9&line=ef5350&point=ffffff&area=true&area_color=ef5350&hide_border=true&hide_title=true)
